@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/F1 2 0 R /F2+0 25 0 R /F3+0 29 0 R /F4+0 33 0 R
 >>
 endobj
 2 0 obj
@@ -12,17 +12,7 @@ endobj
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
-endobj
-4 0 obj
-<<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
-endobj
-5 0 obj
-<<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Contents 37 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 36 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -30,51 +20,34 @@ endobj
   /Type /Page
 >>
 endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.reuters.com/world/americas/brazil-economy-contracts-first-time-since-2021-high-rates-hit-demand-2026-12-02/)
+>> /Border [ 0 0 0 ] /Rect [ 98.39032 616.0276 159.4147 624.4276 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/01/senado-marca-promulgacao-da-pec-da-seguranca-para-quinta-feira.ghtm)
+>> /Border [ 0 0 0 ] /Rect [ 83.65204 475.3276 144.6765 483.7276 ] /Subtype /Link /Type /Annot
+>>
+endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/A <<
+/S /URI /Type /Action /URI (https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
+>> /Border [ 0 0 0 ] /Rect [ 96.27118 334.6276 157.2956 343.0276 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20261203042755+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261203042755+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Radar Matinal) /Trapped /False
->>
-endobj
-8 0 obj
-<<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
->>
-endobj
-9 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 706
->>
-stream
-Gat%_9lHd\&;KZL'm%U%;AO`_fc-u/V+U-T)fa*@!=(Ud41.cmqs/H"R\Zp?U'^pUfCllKba:YQ(E&if&+HWO*tJJ[Kk_!K-QK-6\?BMJ1\*F[.h\.F$9;`j8m-nl:eg^?--H]0_F;$e+JELUE!EJ9iKiOEjc2XW@gEE@`"9Ej"s=U)Yp)rA)OR_NhrP3:bNeUnq=G,r*E:qTmWoLlqMWrQ^;tY.l)9&Q_+uB`+7h%XM>>?!l#\N/N9>FA$]Tb2Hr.&E=Ulm=58s2joc#iI1o8mIhP?dFi!JG3LjhP<`C6Ei9AU(e@FEQm88Wet]h.rZk_"SAluXJgJhi=+.V<*tY?W`?1,uJBY`aufn192MZ:ghne`]Z7p^sUVZ@h[#_'+'biXkfR1lXVo4-pd!?3b1`?]=#]Xh5aT[*$'lW6ijVj4afe:_#=.Bq9'VEgn%E'9Y.48WI'J0328eXmReZhm=SbgS#sOoO*<jKXXKN,5*n;=GnR>9T=^=O0nfdp(eAd_GNU?eluCb5bMGm#'u1r2;3g67tscCVrC$UG:H]*=Q_tb^Go:CW7onL[Q6$d//M+n>o6iEOtASKN5^+J/m'M`XGOMo&Ku0WkS]egLg\E45)"h7.C!Y\APhOE1d>KZ83e:#]^<c5*I<"eXs(rqM82mLF91O&%6\Nt<a0EEfNC.B(BQ\&[db=o>(4[1B)_mbW_Jc~>endstream
-endobj
-xref
-0 10
-0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000649 00000 n 
-0000000717 00000 n 
-0000000997 00000 n 
-0000001056 00000 n 
-trailer
-<<
-/ID 
-[<d4e998fde8579bf5abba68912d8c6b06><d4e998fde8579bf5abba68912d8c6b06>]
-% ReportLab generated PDF document -- digest (opensource)
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 38 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 36 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
 
-/Info 7 0 R
-/Root 6 0 R
-/Size 10
+>> /Type /Page
 >>
-startxref
-1852
-%%EOF
+endobj
